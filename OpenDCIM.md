@@ -1,0 +1,1 @@
+The wiki for openDCIM resides at [wiki.opendcim.org](https://wiki.opendcim.org)
