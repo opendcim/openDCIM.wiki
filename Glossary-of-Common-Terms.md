@@ -3,9 +3,9 @@
 A cabinet is an enclosure for housing your equipment with pre-drilled holes (or squares) along a 4-post support system for mounting equipment.  When you look at the specs for a cabinet, it may list the inches or centimeters, but in the data center industry, the important specification is called U, or Rack Units.  A rack is something different (see below), but the unit of measure is the same between a cabinet and a rack.  The most common size for a data center cabinet is 42 rack units, or 42U.  Not all 42U cabinets will have the same exterior dimensions - what the 42U refers to is the inside height, and there are various options that may extend the width or depth of a cabinet by varying amounts.  Most cabinets today have an outside footprint of 24" wide by 42" deep, but just 10 years ago it was nearly unheard of to have a cabinet with a depth greater than 36".  As hardware evolves, so does the infrastructure.
 </blockquote>
 
+![150px-RPP_Isometric_View](https://github.com/opendcim/openDCIM/assets/1653883/d4a6aac9-0209-4f29-83f1-ee8d542ce886)
 
 ### Breakers / Poles
-[[File:RPP-Panelboards.jpg|150px|link=|left|Remote Distribution Unit]]
 
 <blockquote>
 Breakers are placed in the panels based upon needs, and they will either occupy 1, 2, or 3 poles (slots) each.  The voltage for a single pole is equal to the input 3-phase voltage divided by the Square Root of 3.  So in the US, if we have 208 VAC 3-phase feeding the RDU, a single pole would give us a 120VAC circuit.  When you use a 2-pole breaker, the voltage goes back up to the supply voltage, but it is now a single phase circuit - so in our example, 2 poles would give us a 208VAC single phase circuit.  If you use a 3-pole breaker then you are back to 3-phase at the full voltage, but not the full amperage supplied to the cabinet.  Amperage is clearly marked on each breaker and will be a multiple of 5, though in commercial settings it is very unusual to see any breaker with an amperage ending in a 5.  Most tend to end in a 0.
@@ -35,8 +35,7 @@ Depending on your fault tolerance design, this will be one or more locations in 
 </blockquote>
 
 ### Power Distribution Unit / PDU
-[[File:PDU-Standalone.jpg|300px|link=|left|Power Distribution Units]]
-
+![300px-PDU-Standalone](https://github.com/opendcim/openDCIM/assets/1653883/d8ce3443-7804-40fa-8746-35eba532ae0a)
 
 <blockquote>
 A good rule of thumb to remember the difference between a PDU and an RDU (Remote Distribution Unit) is that a PDU has a transformer.  It may or may not have distribution panels embedded in them, and that's what most commonly confuses some people.  In medium to larger commercial settings (and nearly always in industrial settings) a higher voltage than your data center equipment can operate at is typically provided by your utility.  It is then the customer's (your) responsibility to use step-down transformers to get the voltage to something usable.  In the US, a typical input voltage would be 480VAC 3-phase, but power supplies on your server can only operate in the 100-240VAC (single phase) range, so we have to step it down to something usable.  We'll use a PDU, such as the one pictured here, and step it down to 208VAC 3-phase.  If you don't understand electricity enough to know what is meant by 3-phase vs. single-phase, that's ok for now, but you should look into some electrical primers.  The main thing is to realize when you need single phase versus 3-phase power (nearly all IT equipment uses single phase, but the CDUs will often take input from a 3-phase source and break it down into single phases at the plug level).
@@ -51,7 +50,7 @@ A rack is actually referring to infrastructure that was very commonly found in t
 </blockquote>
 
 ### Remote Distribution Unit / RDU / Remote Power Panel / RPP
-[[File:RPP_Isometric_View.jpg|150px|link=|right|Remote Distribution Unit]]
+![150px-RPP-Panelboards](https://github.com/opendcim/openDCIM/assets/1653883/e07242c0-996e-4966-9982-8e3c1057b7cb)
 
 
 <blockquote>
