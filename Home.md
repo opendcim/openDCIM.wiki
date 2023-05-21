@@ -27,16 +27,33 @@ openDCIM is designed to run on a fairly cookie cutter LAMP system.  However, the
 * It is highly recommended that you install openDCIM as its own Virtual Host on the server rather than as a subtree of an existing site
   - Set up your page as SSL enabled!
   - The main page checks for SSL, and enforces a redirect to https if you are accessing via insecure methods.  If you didn't set up an SSL site, this will result in an infinite loop with your browser until you tell it to stop.
+  - Basic auth is still supported through Apache, but some form of Modern Authentication is highly recommended (SAML/OIDC).   You may offload not only the authentication but also authorization to your Identity Provider.
 * MariaDB/MySQL - you can either run this on the same host or a separate host.  Space requirements are very low.
 * PHP 8.x - Make sure that you have libraries enabled for MySQL and SNMP access.
 
-### Optional Modules (Suggested)
+### Optional Modules
+These are used in the Ubuntu based container build
+* locales-all
+* tzdata 
+* mariadb-client
+* apache2
+* php
+* php-mbstring
+* php-snmp
+* php-gd
+* php-mysql
+* php-zip
+* php-curl
+* php-ldap
+* php-redis (needed when load balancing multiple instances)
+* php-xml 
+* php-php-gettext 
+* locales 
+* graphviz
 
-* SNMP Tools (and the php-snmp module)
-* graphviz package (specifically the dot package)
 
 ## Getting started
-* Some information about running this Cloud Native (in containers) is at https://wiki.opendcim.org/wiki/index.php/Kubernetes
+* Some information about running this Cloud Native (in containers) is at [[Kubernetes]]
 * Download from http://www.opendcim.org/downloads.html
 * Follow the installation instructions in the README file
 ** Set up your database
