@@ -5,6 +5,9 @@ naming scheme, or if using LDAP, have a subtree unique to the company you are at
 
 ![Attr_Mapping](https://github.com/opendcim/openDCIM/assets/1653883/4d65c39f-f9b2-4f98-b606-ffa8321c8d68)
 
+### SAML Account Configuration
+
+Sometimes your account information comes back with parts that you don't want to include in the UserID, such as DOMAIN\.   There is a **Remove Account Prefix** and a **Remove Account Suffix** that you can put values into (this is a substring match, not a Regular Expression) for openDCIM to strip out.  Most commercial SAML providers can strip this out before sending to you, which would typically be the preferred method to ensure consistency.
 
 ### Authentication Fields
 
