@@ -69,6 +69,3 @@ All of the fields here will be provided by your IdP administrator.   If they hav
 
 If you change the value in **Refresh IdP Metadata?** to Yes, once you hit Update, the metadata will be pulled from the IdP and the database will be updated.
 
-### SAML Account Configuration
-
-Sometimes your account information comes back with parts that you don't want to include in the UserID, such as DOMAIN\.   There is a **Remove Account Prefix** and a **Remove Account Suffix** that you can put values into (this is a substring match, not a Regular Expression) for openDCIM to strip out.  Most commercial SAML providers can strip this out before sending to you, which would typically be the preferred method to ensure consistency.
