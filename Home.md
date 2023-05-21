@@ -13,23 +13,31 @@ That being said, we have a very wide range of "clients" using openDCIM, with a v
 
 ## Client Requirements
 * Web browser that is reasonably standards compliant.
-** We do not support Internet Explorer 8 or earlier, in other words
-** Developers regularly test against the latest IE, Chrome, Mozilla, and Safari
-** Some mobile devices (tablets/phones) work decently.  If you want to scan barcodes for input, I suggest looking at Bluetooth enabled scanners (around $200 and up).
+  * We do not support Internet Explorer 8 or earlier, in other words
+  * Developers regularly test against the latest IE, Chrome, Mozilla, and Safari
+  * Some mobile devices (tablets/phones) work decently.  If you want to scan barcodes for input, I suggest looking at Bluetooth enabled scanners (around $200 and up).
 * Javascript must be enabled on your client
 * You must be connected to the network at all times - openDCIM does not work in a batch mode
 
 ## System Requirements
-* Kubernetes with a reverse proxy load balancer
-**OR**
-* LAMP Server (Linux/Apache/MariaDB/PHP) with minimum PHP 8.0
-* 4 GB Memory
-* Enough storage for all of your pictures (recommmended 5 GB)
+
+openDCIM is designed to run on a fairly cookie cutter LAMP system.  However, there is no operating system specific code, so it could conceivably run on any operating system that can run the components.
+
+* Apache Web Server 2.x, or similar web server, with page authentication set up for where you want to install openDCIM
+* It is highly recommended that you install openDCIM as its own Virtual Host on the server rather than as a subtree of an existing site
+  - Set up your page as SSL enabled!
+  - The main page checks for SSL, and enforces a redirect to https if you are accessing via insecure methods.  If you didn't set up an SSL site, this will result in an infinite loop with your browser until you tell it to stop.
+* MariaDB/MySQL - you can either run this on the same host or a separate host.  Space requirements are very low.
+* PHP 8.x - Make sure that you have libraries enabled for MySQL and SNMP access.
+
+### Optional Modules (Suggested)
+
+* SNMP Tools (and the php-snmp module)
+* graphviz package (specifically the dot package)
 
 ## Getting started
 * Some information about running this Cloud Native (in containers) is at https://wiki.opendcim.org/wiki/index.php/Kubernetes
-* First, make sure that you meet the [[System_Requirements|System Requirements]]
-* Then, download from http://www.opendcim.org/downloads.html
+* Download from http://www.opendcim.org/downloads.html
 * Follow the installation instructions in the README file
 ** Set up your database
 ** Configure openDCIM to talk to your database
