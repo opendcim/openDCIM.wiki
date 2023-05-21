@@ -84,11 +84,10 @@ Specifically, a video of the installation process is available at:
 * [[Local_Reports|Integrating Local Reports to the Application]]
 
 ## Shared Template Repository
-One of the really nice bits about openDCIM is that there is a global online repository where other users can submit Device Templates according to the [[RepositoryGuidelines|guidelines]] and then others can download those templates to their own installation.  As the userbase for openDCIM grows, so does the repository.
 
-Do not request an API Key for the repository unless you are submitting templates to it - there is '''no need for an API key''' if you are only going to pull templates from it.
+At one point, I had a grand idea that if I set up a repository for people to submit their device templates and pictures that people would contribute things of value to it.   However, history proved me wrong in that it was quickly inundated with users submitted very incomplete templates with absolutely no regard for consistency in how things were named.  This section of the wiki is still here to let you know that yes, there was a shared repo.   But no, we are not giving out API keys for submitting templates.
 
-[https://repository.opendcim.org openDCIM Repository]
+You are welcome to download what is already in the repository.
 
 ## Basic Navigation
 * The [[Sidebar]]
