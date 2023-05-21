@@ -80,7 +80,6 @@ Specifically, a video of the installation process is available at:
 * [[LDAP]] for Authentication and Authorization is available as of version 4.2.
 * [[Modern Authentication|ModernAuth]] is available for configuration of Authorization and Authentication and is highly recommended
 * RESTful [[API]] Documentation
-* [[Repository_Synchronization|Synchronizing Templates with the Repository]]
 * [[Local_Reports|Integrating Local Reports to the Application]]
 
 ## Shared Template Repository
