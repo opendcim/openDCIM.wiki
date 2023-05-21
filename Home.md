@@ -23,7 +23,7 @@ That being said, we have a very wide range of "clients" using openDCIM, with a v
 
 openDCIM is designed to run on a fairly cookie cutter LAMP system.  However, there is no operating system specific code, so it could conceivably run on any operating system that can run the components.
 
-* Apache Web Server 2.x, or similar web server, with page authentication set up for where you want to install openDCIM
+* Apache Web Server 2.x, or similar web server
 * It is highly recommended that you install openDCIM as its own Virtual Host on the server rather than as a subtree of an existing site
   - Set up your page as SSL enabled!
   - The main page checks for SSL, and enforces a redirect to https if you are accessing via insecure methods.  If you didn't set up an SSL site, this will result in an infinite loop with your browser until you tell it to stop.
