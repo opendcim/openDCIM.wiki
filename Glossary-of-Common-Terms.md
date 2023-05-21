@@ -1,10 +1,10 @@
-'''Cabinet'''
+### Cabinet
 <blockquote>
 A cabinet is an enclosure for housing your equipment with pre-drilled holes (or squares) along a 4-post support system for mounting equipment.  When you look at the specs for a cabinet, it may list the inches or centimeters, but in the data center industry, the important specification is called U, or Rack Units.  A rack is something different (see below), but the unit of measure is the same between a cabinet and a rack.  The most common size for a data center cabinet is 42 rack units, or 42U.  Not all 42U cabinets will have the same exterior dimensions - what the 42U refers to is the inside height, and there are various options that may extend the width or depth of a cabinet by varying amounts.  Most cabinets today have an outside footprint of 24" wide by 42" deep, but just 10 years ago it was nearly unheard of to have a cabinet with a depth greater than 36".  As hardware evolves, so does the infrastructure.
 </blockquote>
 
 
-'''Breakers / Poles'''
+### Breakers / Poles
 [[File:RPP-Panelboards.jpg|150px|link=|left|Remote Distribution Unit]]
 
 <blockquote>
@@ -12,7 +12,7 @@ Breakers are placed in the panels based upon needs, and they will either occupy 
 
 Breakers are typically derated by 80% at the recommendation of NFPA70E / National Electrical Code.  What this means is that you can run continuously at 80% without tripping the breaker, and you can go over 80% for periods of time before you will trip the breaker.  You can even go over 100% for short periods of time.  There is a curvature plotted by the manufacturer that will show the performance of the breaker at various loads (amperages), but the rule of thumb is that you always want to plan based on that 80% derating.  That's why we automatically derate all amperages entered in openDCIM.  If you define a CDU has being fed from a 208VAC panel on a 3-pole breaker at 30A, the capacity display will show 8.6 kW.  However, if you perform the math based on 100% rating you will get a higher number</blockquote>
 
-:: (208VAC * sqrt(3) * 30) = 10.6 kW
+``` (208VAC * sqrt(3) * 30) = 10.6 kW ```
 
 <blockquote>
 No, we're not being paid under the table by breaker manufacturers to make you buy more breakers.  We're simply keeping you out of trouble by not letting you plan on that 100% rating unless YOU make the conscious decision to do so (in your head - there's no way to override it in openDCIM).
@@ -24,17 +24,17 @@ No, we're not being paid under the table by breaker manufacturers to make you bu
 
 
 
-'''CDU / Cabinet Distribution Unit'''
+### CDU / Cabinet Distribution Unit
 <blockquote>
 In other words, a Power Strip.  Many people use the term CDU because (a) it's cool to use acronyms and (b) it helps to differentiate it from what most people use at home - something picked up from the mega market when it was on sale for $6.99.  Today's data center CDUs are typically IP addressable and intelligent enough to provide near real-time (we say near real-time, because there is a standard for energy billing precision, and most CDUs don't meet that standard) statistics on power consumption.  Some models also have ports that allow you to connect environmental sensors to them for monitoring things like temperature and humidity at the cabinet level, and some even have remote on/off switching per port.
 </blockquote>
 
-'''Point of Demarcation / Point of Entry'''
+### Point of Demarcation / Point of Entry
 <blockquote>
 Depending on your fault tolerance design, this will be one or more locations in your facility where your service providers (electrical utility, ISP) enter and then terminate into some device that allows you, the customer, to extend that service as needed.  In other words, it's the point where your utility no longer worries about the physical infrastructure.  If you have designed your facility to be concurrently maintainable, there would be a minimum of two separate points of entry to your facility for all utilities.
 </blockquote>
 
-'''Power Distribution Unit / PDU'''
+### Power Distribution Unit / PDU
 [[File:PDU-Standalone.jpg|300px|link=|left|Power Distribution Units]]
 
 
@@ -45,12 +45,12 @@ A good rule of thumb to remember the difference between a PDU and an RDU (Remote
 
 
 
-'''Rack'''
+### Rack
 <blockquote>
 A rack is actually referring to infrastructure that was very commonly found in telecom closets and central offices - it is a 2-post system designed to house devices that don't need that additional support.  As most hardware has gotten heavier since the early 2000s, it is becoming less and less common to see these racks in a data center other than at the point of demarcation.
 </blockquote>
 
-'''Remote Distribution Unit / RDU / Remote Power Panel / RPP'''
+### Remote Distribution Unit / RDU / Remote Power Panel / RPP
 [[File:RPP_Isometric_View.jpg|150px|link=|right|Remote Distribution Unit]]
 
 
