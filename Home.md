@@ -89,8 +89,8 @@ At one point, I had a grand idea that if I set up a repository for people to sub
 You are welcome to download what is already in the repository.
 
 ## Basic Navigation
-* The [[Sidebar]]
-* Data Center [[Map_Navigation|Maps]]
+
+You have the option of maps not only of the data center floor plans, but of the region (in the case of multiple data centers) to drill down from the top view to a more detailed view.   The other option is to utilize the Side Navigation Tree, where the hierarchical structure of your data center elements are displayed.
 
 ## Site Management
 * Managing [[People]]
