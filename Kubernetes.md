@@ -9,8 +9,8 @@ You should migrate your /pictures and /drawings folders to shared storage, such 
 ### Periodic (CRON) Jobs
 Containers don't run the full set of background daemons, so there is no cron running in the openDCIM container.   However, Kubernetes has a built-in function that will allow you to run periodic jobs.    Here are some sample ones, along with the full openDCIM deployment.
 
-<b>poll-temp-sensors.yaml</b>
-<pre>
+### poll-temp-sensors.yaml
+```
 apiVersion: batch/v1beta1
 kind: CronJob
 metadata:
@@ -32,10 +32,10 @@ spec:
             - secretRef:
                 name: opendcim
           restartPolicy: Never
-</pre>
+```
 
-<b>poll-pdu-stats.yaml</b>
-<pre>
+### poll-pdu-stats.yaml
+```
 apiVersion: batch/v1beta1
 kind: CronJob
 metadata:
@@ -57,11 +57,11 @@ spec:
             - secretRef:
                 name: opendcim
           restartPolicy: Never
-</pre>
+```
 
 ### configmap.yaml
 These are your environment variables that will change the behavior of openDCIM.   They are dynamically updated, so as soon as you make a change in the configMap, it will change the values in the running containers.
-<code><pre>
+```
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -74,12 +74,12 @@ data:
   OPENDCIM_DB_USER: dcim
   OPENDCIM_AUTH: "LDAP"
   OPENDCIM_DEVMODE: "FALSE"
-</pre></code>
+```
 
 ### service.yaml
 
 This defines a service so that it can be exposed through a LoadBalancer or, in this example, an ingress rule.
-<code><pre>
+```
 apiVersion: v1
 kind: Service
 metadata:
@@ -93,12 +93,12 @@ spec:
     name: http
   selector:
     app: opendcim
-</pre></code>
+```
 
 ### ingress.yaml
 
 Definition of the inbound rule for ingress to the service.   Swap out dcim.YOURDOMAIN.COM with the URL you are using.  This ingress rule assumes that you are running cert-manager for automatic certificate management.   Adjust accordingly.
-<code><pre>
+```
 apiVersion: extensions/v1beta1
 kind: Ingress
 metadata:
@@ -121,12 +121,12 @@ spec:
   - hosts:
     - dcim.YOURDOMAIN.COM
     secretName: opendcim-tls
-</pre></code>
+```
 
 ### cert.yaml
 
 This only works if you have CertManager installed and running in your Kubernetes cluster, otherwise you have to follow documentation on how to add the opendcim-tls secret the old fashioned way.
-<code><pre>
+```
 apiVersion: certmanager.k8s.io/v1alpha1
 kind: Certificate
 metadata:
@@ -140,12 +140,12 @@ spec:
   commonName: dcim.YOURDOMAIN.COM
   dnsNames:
   - dcim.YOURDOMAIN.COM
-</pre></code>
+```
 
 ### deployment.yaml
 
 This is the main controller.   Suggested minimum of 2 replicas for some level of fault tolerance, but that is only useful if your MySQL/Maria database is a fault-tolerant cluster.   There are plenty of example online for how to set up a Galera cluster, including some in Kubernetes.
-<code><pre>
+```
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -199,4 +199,4 @@ spec:
         nfs:
           path: /opendcim-data
           server: nfs-server.yourdomain.com
-</pre></code>
+```
