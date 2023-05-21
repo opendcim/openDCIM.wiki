@@ -1,6 +1,6 @@
-'''Welcome to the openDCIM WIKI'''
+# Welcome to the openDCIM WIKI
 
-== Data Center Management Basics ==
+## Data Center Management Basics
 
 Data Centers have been around since the first computers were built, only they weren't called data centers, yet.  However, there's a lot of talk about what exactly constitutes a data center.  Is a closet with 1 computer in it a data center?  What if it's in a cabinet?  How about an office with desktop PC's lined up across shelved?  Is there a minimum size to qualify as a data center?  We, the openDCIM project, have adopted a very simple philosophy around it - if it's important enough for you to want to track it, it's a data center.
 
@@ -12,7 +12,7 @@ That being said, we have a very wide range of "clients" using openDCIM, with a v
 
 [[Regulations]]
 
-== Client Requirements ==
+## Client Requirements
 * Web browser that is reasonably standards compliant.
 ** We do not support Internet Explorer 8 or earlier, in other words
 ** Developers regularly test against the latest IE, Chrome, Mozilla, and Safari
@@ -20,7 +20,14 @@ That being said, we have a very wide range of "clients" using openDCIM, with a v
 * Javascript must be enabled on your client
 * You must be connected to the network at all times - openDCIM does not work in a batch mode
 
-== Getting started ==
+## System Requirements
+* Kubernetes with a reverse proxy load balancer
+**OR**
+* LAMP Server (Linux/Apache/MariaDB/PHP) with minimum PHP 8.0
+* 4 GB Memory
+* Enough storage for all of your pictures (recommmended 5 GB)
+
+## Getting started
 * Some information about running this Cloud Native (in containers) is at https://wiki.opendcim.org/wiki/index.php/Kubernetes
 * First, make sure that you meet the [[System_Requirements|System Requirements]]
 * Then, download from http://www.opendcim.org/downloads.html
@@ -39,31 +46,31 @@ Several videos exist on YouTube to guide you through the process of setting up a
 
 Specifically, a video of the installation process is available at:
 
-<youtube>UjNsmSN687g</youtube>
+[Installing openDCIM from Scratch](https://www.youtube.com/watch?v=UjNsmSN687g)
 
-== Upgrading ==
+## Upgrading
 
 * Simply untar the new version onto your server, configure, and browse to the site.  The install.php will automatically run if it is present.  That being said, however, there are a few more steps involved in a "best practices" [[Upgrade|upgrade]].
 
-== Integration ==
+## Integration
 * [[LDAP]] for Authentication and Authorization is available as of version 4.2.
 * [[Modern Authentication|ModernAuth]] is available for configuration of Authorization and Authentication and is highly recommended
 * RESTful [[API]] Documentation
 * [[Repository_Synchronization|Synchronizing Templates with the Repository]]
 * [[Local_Reports|Integrating Local Reports to the Application]]
 
-== Shared Template Repository ==
+## Shared Template Repository
 One of the really nice bits about openDCIM is that there is a global online repository where other users can submit Device Templates according to the [[RepositoryGuidelines|guidelines]] and then others can download those templates to their own installation.  As the userbase for openDCIM grows, so does the repository.
 
 Do not request an API Key for the repository unless you are submitting templates to it - there is '''no need for an API key''' if you are only going to pull templates from it.
 
 [https://repository.opendcim.org openDCIM Repository]
 
-== Basic Navigation ==
+## Basic Navigation
 * The [[Sidebar]]
 * Data Center [[Map_Navigation|Maps]]
 
-== Site Management ==
+## Site Management
 * Managing [[People]]
 * Asset Ownership - [[Departments]]
 ** Relationship of [[DepartmentContacts|Department Contacts]]
@@ -79,7 +86,7 @@ Do not request an API Key for the repository unless you are submitting templates
 * Managing [[Manufacturers]]
 * Managing [[DeviceTemplates|Device Templates]]
 
-== Daily Operations ==
+## Daily Operations
 
 * Entering [[Rack_Requests-Users|Rack Requests (Users)]]
 * Completing [[Rack_Requests-Admins|Rack Requests (Admins)]]
@@ -91,7 +98,7 @@ Do not request an API Key for the repository unless you are submitting templates
 * [[MovingDevices|Moving Devices to New Locations]]
 * The [[StorageRoom|Storage Room (Surplus)]]
 
-== Auditing ==
+## Auditing
 
-== Reporting ==
+## Reporting
 
