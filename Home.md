@@ -10,7 +10,6 @@ That being said, we have a very wide range of "clients" using openDCIM, with a v
 
 [[Standards]]
 
-[[Regulations]]
 
 ## Client Requirements
 * Web browser that is reasonably standards compliant.
