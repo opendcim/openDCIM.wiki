@@ -4,7 +4,7 @@ There are several bulk load operations (as of version 4.3) that will allow you t
 
 <strong>Bulk Operations is a separate right for each user.  SiteAdmin does not automatically receive the right because bulk imports are a great way to mess up your data.  You will need to grant it to whoever needs it.</strong>
 
-<youtube>vbX1IVOhUIU</youtube>
+[openDCIM Bulk Operations](https://www.youtube.com/watch?v=vbX1IVOhUIU)
 
 ## Import New Devices
 
