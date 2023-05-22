@@ -127,10 +127,11 @@ Please be aware that once a device is deleted, there is no '''undo''' so extreme
 
 There are template spreadsheets available for you to use that simply have the column headers already in place.  You are welcome to use them as a starting point for your own operations.
 
-[http://www.opendcim.org/Bulk_Device_Import_Template.xlsx Bulk Device Import Template]
 
-[http://www.opendcim.org/Bulk_Cabinet_Import_Template.xlsx Bulk Cabinet Import Template]
+[Bulk_Device_Import_Template.xlsx](https://github.com/opendcim/openDCIM/files/11533884/Bulk_Device_Import_Template.xlsx)
 
-[http://www.opendcim.org/Bulk_Network_Import_Template.xlsx Bulk Network Import Template]
+[Bulk_Cabinet_Import_Template.xlsx](https://github.com/opendcim/openDCIM/files/11533885/Bulk_Cabinet_Import_Template.xlsx)
 
-[http://www.opendcim.org/Bulk_Move_and_Delete_Template.xlsx Bulk Move/Delete Import Template]
+[Bulk_Network_Import_Template.xlsx](https://github.com/opendcim/openDCIM/files/11533886/Bulk_Network_Import_Template.xlsx)
+
+[Bulk_Move_and_Delete_Template.xlsx](https://github.com/opendcim/openDCIM/files/11533891/Bulk_Move_and_Delete_Template.xlsx)
