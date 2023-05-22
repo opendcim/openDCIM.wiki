@@ -56,9 +56,9 @@ These are used in the Ubuntu based container build
 * Some information about running this Cloud Native (in containers) is at [[Kubernetes]]
 * Download from http://www.opendcim.org/downloads.html
 * Follow the installation instructions in the README file
-** Set up your database
-** Configure openDCIM to talk to your database
-** Log in for the first time.  '''The first user to log in is the default administrator! (when using Apache authentication)'''
+  * Set up your database
+  * Configure openDCIM to talk to your database
+  * Log in for the first time.  '''The first user to log in is the default administrator! (when using Apache authentication)'''
 * Follow the [[Configuration]] guide
 * Setting up [[BackgroundJobs|background jobs (cron)]].
 * [[Ubuntu]] 15.04 specific installation notes
@@ -95,16 +95,16 @@ You have the option of maps not only of the data center floor plans, but of the 
 ## Site Management
 * Managing [[People]]
 * Asset Ownership - [[Departments]]
-** Relationship of [[DepartmentContacts|Department Contacts]]
+  * Relationship of [[DepartmentContacts|Department Contacts]]
 * [[BulkOperations|Bulk Load Operations]]
 * Managing [[DataCenters|Data Centers]]
-** Managing [[PowerSources|Power Sources]]
-** Managing [[PowerPanels|Power Panels]]
-** Creating your [[FloorPlan]]
-** Managing [[Cabinets]] (The container itself)
-** [[CabNavigator|Navigating Cabinets]] (The items within the container)
-*** Managing [[PowerDistribution|Power Strips]]
-*** Managing [[Infrastructure]] Components
+  * Managing [[PowerSources|Power Sources]]
+  * Managing [[PowerPanels|Power Panels]]
+  * Creating your [[FloorPlan]]
+  * Managing [[Cabinets]] (The container itself)
+  * [[CabNavigator|Navigating Cabinets]] (The items within the container)
+    * Managing [[PowerDistribution|Power Strips]]
+    * Managing [[Infrastructure]] Components
 * Managing [[Manufacturers]]
 * Managing [[DeviceTemplates|Device Templates]]
 
@@ -113,10 +113,10 @@ You have the option of maps not only of the data center floor plans, but of the 
 * Entering [[Rack_Requests-Users|Rack Requests (Users)]]
 * Completing [[Rack_Requests-Admins|Rack Requests (Admins)]]
 * Entering New [[Devices|Devices]]
-** Reserving Space
-** Documenting [[PowerConnections|Power Connections]]
-** Documenting [[NetworkConnections|Network Connections]]
-** Creating a [[WorkOrderBuilder|Work Order]]
+  * Reserving Space
+  * Documenting [[PowerConnections|Power Connections]]
+  * Documenting [[NetworkConnections|Network Connections]]
+  * Creating a [[WorkOrderBuilder|Work Order]]
 * [[MovingDevices|Moving Devices to New Locations]]
 * The [[StorageRoom|Storage Room (Surplus)]]
 
