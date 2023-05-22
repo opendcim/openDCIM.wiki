@@ -1,4 +1,4 @@
-If you've viewed the page on [[Contacts|Managing Contacts]] then you already know that Departments are the true "owners" of assets within the data center.  The reasoning behind this is that when John in Accounting sets up a server, and then gets a job somewhere else a year later, the server doesn't leave with him.  It really belongs to Accounting.  For that reason, [[Contacts]] are associated with a Department (and can even be listed for multiple departments) but the ownership itself goes to the Department.
+If you've viewed the page on [[People]] then you already know that Departments are the true "owners" of assets within the data center.  The reasoning behind this is that when John in Accounting sets up a server, and then gets a job somewhere else a year later, the server doesn't leave with him.  It really belongs to Accounting.  For that reason, [[People]] are associated with a Department (and can even be listed for multiple departments) but the ownership itself goes to the Department.
 
 Departments are represented in the fac_Department, and Contact associations to Departments are stored in fac_DeptContacts.
 
