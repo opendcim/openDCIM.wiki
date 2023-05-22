@@ -123,7 +123,7 @@ All columns below are required to be mapped:
 
 Please be aware that once a device is deleted, there is no '''undo''' so extreme caution should be utilized with this operation.
 
-== Sample Bulk Upload Template Files ==
+## Sample Bulk Upload Template Files
 
 There are template spreadsheets available for you to use that simply have the column headers already in place.  You are welcome to use them as a starting point for your own operations.
 
