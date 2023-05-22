@@ -66,7 +66,7 @@ These are used in the Ubuntu based container build
 * Why doesn't [[Translation]] work on my system?  Everything is still in English
 * How to add your [[SiteContact|Site Contact]] information to the login and main pages.
 
-Several videos exist on YouTube to guide you through the process of setting up and using openDCIM.  Check it out [http://www.youtube.com/channel/UCdDKR8jKgL_3C9YbH-cwb8Q here].
+Several videos exist on YouTube to guide you through the process of setting up and using openDCIM.  Check it out [here](http://www.youtube.com/channel/UCdDKR8jKgL_3C9YbH-cwb8Q).
 
 Specifically, a video of the installation process is available at:
 
