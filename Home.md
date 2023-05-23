@@ -97,22 +97,22 @@ You have the option of maps not only of the data center floor plans, but of the 
 * Asset Ownership - [[Departments]]
   * Relationship of [[DepartmentContacts|Department Contacts]]
 * [[BulkOperations|Bulk Load Operations]]
-* Managing [[DataCenters|Data Centers]]
-  * Managing [[PowerSources|Power Sources]]
-  * Managing [[PowerPanels|Power Panels]]
-  * Creating your [[FloorPlan]]
+* Managing [Data Centers](DataCenters)
+  * Managing [Power Sources](PowerSources)
+  * Managing [Power Panels](PowerPanels)
+  * Creating your [FloorPlan](Floor Plan)
   * Managing [[Cabinets]] (The container itself)
-  * [[CabNavigator|Navigating Cabinets]] (The items within the container)
-    * Managing [[PowerDistribution|Power Strips]]
+  * [Navigating Cabinets](CabNavigator) (The items within the container)
+    * Managing [Power Strips](PowerDistribution)
     * Managing [[Infrastructure]] Components
 * Managing [[Manufacturers]]
-* Managing [[DeviceTemplates|Device Templates]]
+* Managing [Device Templates](DeviceTemplates)
 
 ## Daily Operations
 
-* Entering [[Rack_Requests-Users|Rack Requests (Users)]]
+* Entering [Rack Requests (Users)](RackRequests-Users)
 * Completing [[Rack_Requests-Admins|Rack Requests (Admins)]]
-* Entering New [[Devices|Devices]]
+* Entering New [[Devices]]
   * Reserving Space
   * Documenting [[PowerConnections|Power Connections]]
   * Documenting [[NetworkConnections|Network Connections]]
