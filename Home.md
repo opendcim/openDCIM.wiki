@@ -100,7 +100,7 @@ You have the option of maps not only of the data center floor plans, but of the 
 * Managing [Data Centers](DataCenters)
   * Managing [Power Sources](PowerSources)
   * Managing [Power Panels](PowerPanels)
-  * Creating your [FloorPlan](Floor Plan)
+  * Creating your [Floor Plan](FloorPlan)
   * Managing [[Cabinets]] (The container itself)
   * [Navigating Cabinets](CabNavigator) (The items within the container)
     * Managing [Power Strips](PowerDistribution)
