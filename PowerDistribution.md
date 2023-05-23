@@ -1,6 +1,6 @@
 # Power Strips
 
-Power strips represent the last infrastructure component in delivering power to a device. Power strips are managed from the '''Power Distribution''' box in a Cabinet. To add a power strip press the '''Add CDU''' button in the '''Power Distribution''' box and fill out the displayed form. To update an existing Power Strip click its name in the '''Power Distribution''' box.
+Power strips represent the last infrastructure component in delivering power to a device. Power strips are managed from the **Power Distribution** box in a Cabinet. To add a power strip press the **Add CDU** button in the **Power Distribution** box and fill out the displayed form. To update an existing Power Strip click its name in the **Power Distribution** box.
 
 ## Database Information
 
