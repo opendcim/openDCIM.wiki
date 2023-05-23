@@ -1,6 +1,6 @@
 # Data Center Floor Plans
 
-The easiest and most intuitive way to navigate the system is to utilize a floor plan of your [[DataCenters|data center]].  openDCIM will not generate a floor plan for you, but can easily import floor plans that you have made already.
+The easiest and most intuitive way to navigate the system is to utilize a floor plan of your [data center](DataCenters).  openDCIM will not generate a floor plan for you, but can easily import floor plans that you have made already.
 
 ## Supported Formats
 
