@@ -141,6 +141,7 @@ ln -s openDCIM-23.01 opendcim
 mkdir -p assets/{pictures,drawings}
 chown apache:apache assets/*
 ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
+cp opendcim/db.inc.php-dist opendcim/db.inc.php
 ```
 
 ### Add user to htpasswd for apache authentication
