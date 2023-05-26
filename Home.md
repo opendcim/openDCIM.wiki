@@ -144,6 +144,12 @@ ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
 cp opendcim/db.inc.php-dist opendcim/db.inc.php
 ```
 
+### Either disable selinux or plan to deal with it.
+```
+semanage fcontext -a -t httpd_sys_rw_content_t "/opt/openDCIM/assets(/.*)?"
+restorecon -R -v /opt/openDCIM/assets
+```
+
 ### Add user to htpasswd for apache authentication
 ```
 htpasswd -c /opt/openDCIM/.htpasswd dcim
