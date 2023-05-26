@@ -70,7 +70,7 @@ These are used in the Ubuntu based container build
 
 ### Install all the components that are necessary
 ```
-yum install mod_ssl httpd php mariadb-server php-pdo php-mysqlnd php-mbstring php-snmp php-xml php-snmp php-gd php-ldap php-intl graphviz graphviz-gd
+yum install mod_ssl httpd php mariadb-server php-pdo php-mysqlnd php-mbstring php-snmp php-xml php-snmp php-gd php-ldap php-intl graphviz graphviz-gd wget vim
 ```
 
 ### Enable mariadb and apache to start at boot
