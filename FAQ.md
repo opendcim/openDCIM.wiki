@@ -1,6 +1,5 @@
-## Getting 404 trying to access some links/images
 <details>
-  <summary>AllowEncodedSlashes On</summary>
+  <summary><b><u><font size="+2">Getting 404 trying to access some links/images</font></u></b></summary>
 
 ***
 
