@@ -53,6 +53,7 @@ MariaDB [(none)]> exit
      SSLCertificateKeyFile "/etc/pki/tls/private/localhost.key"
      SSLCertificateFile "/etc/pki/tls/certs/localhost.crt"
      SSLCACertificateFile "/etc/pki/tls/certs/ca-bundle.crt"
+     AllowEncodedSlashes On
      <Directory /opt/openDCIM/opendcim>
          AllowOverride All
          AuthType Basic
