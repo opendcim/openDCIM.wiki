@@ -198,6 +198,11 @@ ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
 cp opendcim/db.inc.php-dist opendcim/db.inc.php
 ```
 
+### If translations are desired install the relevant locales
+```
+yum -y install $(for x in $(ls /opt/openDCIM/opendcim/locale/); do echo -n " glibc-langpack-${x%_*}"; done)
+```
+
 ### Either disable selinux or plan to deal with it.
 ```
 semanage fcontext -a -t httpd_sys_rw_content_t "/opt/openDCIM/assets(/.*)?"
