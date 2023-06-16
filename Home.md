@@ -62,6 +62,7 @@ These are used in the Ubuntu based container build
 * Follow the [[Configuration]] guide
 * Setting up [[BackgroundJobs|background jobs (cron)]].
 * [[Ubuntu]] 15.04 specific installation notes
+* [OpenSUSE 15 Installation](OpenSUSE) guide
 * [RHEL 9 Installation](RHEL) guide
 * Why doesn't [[Translation]] work on my system?  Everything is still in English
 * How to add your [[SiteContact|Site Contact]] information to the login and main pages.
