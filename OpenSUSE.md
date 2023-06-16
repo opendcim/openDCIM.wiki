@@ -103,7 +103,6 @@ firewall-cmd --reload
 
 ### Enable SSL usage in apache
 ```
-# enable ssl usage in apache
 [[ ! $(grep ^APACHE_SERVER_FLAGS= /etc/sysconfig/apache2 | grep SSL) ]] && sed -i.bak 's/APACHE_SERVER_FLAGS="[^"]*/& SSL/' /etc/sysconfig/apache2
 ```
 
