@@ -3,7 +3,7 @@
 ### Install all the components that are necessary
 ```
 yum -y module install php:8.0/common
-yum -y install php php-gd php-intl php-ldap php-mysqlnd php-pdo php-snmp php-xml php-mbstring mod_ssl httpd mariadb-server gd graphviz wget vim
+yum -y install php php-gd php-intl php-ldap php-mysqlnd php-pdo php-snmp php-xml php-mbstring php-pecl-zip mod_ssl httpd mariadb-server gd graphviz wget vim
 # optional for selinux management
 yum -y install policycoreutils-python-utils
 ```
@@ -123,7 +123,7 @@ https://<server ip goes here>
 
 ### Install all the components that are necessary
 ```
-yum install mod_ssl httpd php mariadb-server php-pdo php-mysqlnd php-mbstring php-snmp php-xml php-snmp php-gd php-ldap php-intl graphviz graphviz-gd wget vim
+yum install mod_ssl httpd php mariadb-server php-pdo php-mysqlnd php-mbstring php-pecl-zip php-snmp php-xml php-snmp php-gd php-ldap php-intl graphviz graphviz-gd wget vim
 ```
 
 ### Enable mariadb and apache to start at boot
