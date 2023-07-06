@@ -131,13 +131,6 @@ sudo cp opendcim/db.inc.php-dist opendcim/db.inc.php
 sudo htpasswd -c /opt/openDCIM/.htpasswd dcim
 ````
 
-### Open the default firewall rules to allow connection to apache
-```
-firewall-cmd --add-service=http --permanent
-firewall-cmd --add-service=https --permanent
-firewall-cmd --reload
-```
-
 ### Enable rewrite and ssl modules as well as new opendcim site then restart apache2
 ```
 sudo a2enmod rewrite
