@@ -72,9 +72,9 @@ MariaDB [(none)]> exit
 ```
 mkdir -p /opt/openDCIM/
 cd /opt/openDCIM/
-wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.01.tar.gz
-tar -zxpf 23.01.tar.gz
-ln -s openDCIM-23.01 opendcim
+wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.02.tar.gz
+tar -zxpf 23.02.tar.gz
+ln -s openDCIM-23.02 opendcim
 mkdir -p assets/{pictures,drawings}
 chown apache:apache assets/*
 ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
@@ -189,9 +189,9 @@ MariaDB [(none)]> exit
 ```
 mkdir -p /opt/openDCIM/
 cd /opt/openDCIM/
-wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.01.tar.gz
-tar -zxpf 23.01.tar.gz
-ln -s openDCIM-23.01 opendcim
+wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.02.tar.gz
+tar -zxpf 23.02.tar.gz
+ln -s openDCIM-23.02 opendcim
 mkdir -p assets/{pictures,drawings}
 chown apache:apache assets/*
 ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
