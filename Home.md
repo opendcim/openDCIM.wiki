@@ -61,9 +61,9 @@ These are used in the Ubuntu based container build
   * Log in for the first time.  '''The first user to log in is the default administrator! (when using Apache authentication)'''
 * Follow the [[Configuration]] guide
 * Setting up [[BackgroundJobs|background jobs (cron)]].
-* [[Ubuntu]] 15.04 specific installation notes
-* [OpenSUSE 15 Installation](OpenSUSE) guide
-* [RHEL 9 Installation](RHEL) guide
+* [Ubuntu Installation](Ubuntu) guide
+* [OpenSUSE Installation](OpenSUSE) guide
+* [RHEL Installation](RHEL) guide
 * Why doesn't [[Translation]] work on my system?  Everything is still in English
 * How to add your [[SiteContact|Site Contact]] information to the login and main pages.
 
