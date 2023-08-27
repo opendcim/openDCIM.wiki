@@ -123,7 +123,7 @@ https://<server ip goes here>
 
 ### Install all the components that are necessary
 ```
-yum install mod_ssl httpd php mariadb-server php-pdo php-mysqlnd php-mbstring php-pecl-zip php-snmp php-xml php-snmp php-gd php-ldap php-intl graphviz graphviz-gd wget vim
+yum install mod_ssl httpd php mariadb-server php-pdo php-mysqlnd php-mbstring php-pecl-zip php-snmp php-xml php-snmp php-gd php-ldap php-intl graphviz graphviz-gd wget vim tar
 ```
 
 ### Enable mariadb and apache to start at boot
