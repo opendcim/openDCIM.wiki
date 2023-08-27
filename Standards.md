@@ -4,7 +4,7 @@ Standards are typically global in scope and are not to be confused with regulati
 
 [ITIL](https://en.wikipedia.org/wiki/ITIL) is probably the most globally accepted standard/recommendation for data center and IT processes.
 
-[BICSI](https://www.bicsi.org/book_details.aspx?Book=BICSI-002-CM-14-v5&d=0) is basically a standards body that was created after the breakup of the original AT&T/Bell Labs corporations.  They have a comprehensive "How to Data Center" standard, called 002, and the latest revision was in 2014 (so it's really called 002-2014).  It covers a very wide range of subject matter.
+[BICSI](https://www.bicsi.org/standards/available-standards-store/single-purchase/ansi-bicsi-002-2019-data-center-design) is basically a standards body that was created after the breakup of the original AT&T/Bell Labs corporations.  They have a comprehensive "How to Data Center" standard, called 002, and the latest revision was in 2014 (so it's really called 002-2014).  It covers a very wide range of subject matter.
 
 ## Cabling
 
