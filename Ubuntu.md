@@ -117,9 +117,9 @@ sudo openssl req -x509 -newkey rsa:4096 -keyout /etc/ssl/private/localhost.key -
 ```
 sudo mkdir -p /opt/openDCIM/
 cd /opt/openDCIM/
-sudo wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.02.tar.gz
-sudo tar -zxpf 23.02.tar.gz
-sudo ln -s openDCIM-23.02 opendcim
+sudo wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.03.tar.gz
+sudo tar -zxpf 23.03.tar.gz
+sudo ln -s openDCIM-23.03 opendcim
 sudo mkdir -p assets/{pictures,drawings}
 sudo chown www-data:www-data assets/*
 sudo ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
