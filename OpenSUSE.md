@@ -80,9 +80,9 @@ openssl req -x509 -newkey rsa:4096 -keyout /etc/apache2/ssl.key/localhost.key -o
 ```
 mkdir -p /opt/openDCIM/
 cd /opt/openDCIM/
-wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.02.tar.gz
-tar -zxpf 23.02.tar.gz
-ln -s openDCIM-23.02 opendcim
+wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.03.tar.gz
+tar -zxpf 23.03.tar.gz
+ln -s openDCIM-23.03 opendcim
 mkdir -p assets/{pictures,drawings}
 chown wwwrun:wwwrun assets/*
 ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
