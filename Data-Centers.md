@@ -1,4 +1,4 @@
-**Creating a Data Center is not the first step!**  If you have not been following the wiki topics from the top down, then you have skipped over some items that could be a dependency.  Sure, you can enter your Data Center first, but you will still need to go back and enter information like [[Departments]] and [[People]].
+**Creating a Data Center is not the first step!**  If you have not been following the wiki topics from the top down, then you have skipped over some items that could be a dependency.  Sure, you can enter your Data Center first, but you will still need to go back and enter information like [Departments](User-Administration#dept-administration) and [People](User-Administration#user-administration).
 
 
 ## Layouts
