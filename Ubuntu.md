@@ -144,4 +144,119 @@ sudo systemctl restart apache2
 https://<server ip goes here>
 ```
 
+# Ubuntu 22.04 Installation Instructions
+
+### Install all the components that are necessary
+```
+sudo apt update
+
+sudo apt install -y vim lsb-release ca-certificates php-mbstring php php-snmp php-gd php-ldap php-curl php-xml php-mysql php-zip php-intl mariadb-server tzdata locales-all graphviz locales
+
+```
+
+### Enable mariadb and apache to start at boot
+```
+sudo systemctl enable apache2.service --now
+sudo systemctl enable mariadb.service --now
+```
+
+### Configure mariadb
+```
+sudo mysql_secure_installation
+
+Switch to unix_socket authentication [Y/n] n
+ ... skipping.
+Change the root password? [Y/n]
+New password:
+Re-enter new password:
+Password updated successfully!
+Reloading privilege tables..
+ ... Success!
+Remove anonymous users? [Y/n]
+ ... Success!
+Disallow root login remotely? [Y/n]
+ ... Success!
+Remove test database and access to it? [Y/n]
+ - Dropping test database...
+ ... Success!
+ - Removing privileges on test database...
+ ... Success!
+Reload privilege tables now? [Y/n]
+ ... Success!
+```
+
+### Create database
+```
+# sudo mysql -u root -p
+MariaDB [(none)]> create database dcim;
+MariaDB [(none)]> grant all privileges on dcim.* to 'dcim' identified by 'dcim';
+MariaDB [(none)]> exit
+```
+
+### Create SSL certificate
+```
+sudo openssl req -x509 -newkey rsa:4096 -keyout /etc/ssl/private/localhost.key -out /etc/ssl/certs/localhost.crt -sha256 -days 3650 -nodes -subj "/C=XX/ST=StateName/L=CityName/O=CompanyName/OU=CompanySectionName/CN=$(hostname)"
+```
+
+### Add a virtual host for opendcim
+```
+# sudo vim /etc/apache2/sites-available/opendcim.conf
+```
+```
+ <VirtualHost *:443>
+     ServerAdmin you@example.net
+     DocumentRoot /opt/openDCIM/opendcim
+     ServerName opendcim.example.net
+     SSLEngine on
+     SSLCertificateKeyFile "/etc/ssl/private/localhost.key"
+     SSLCertificateFile "/etc/ssl/certs/localhost.crt"
+     AllowEncodedSlashes On
+     <Directory "/opt/openDCIM">
+         AllowOverride None
+         Options Indexes FollowSymLinks
+         # Allow open access:
+         Require all granted
+     </Directory>
+     <Directory /opt/openDCIM/opendcim>
+         AllowOverride All
+         AuthType Basic
+         AuthName "openDCIM"
+         AuthUserFile /opt/openDCIM/.htpasswd
+         Require valid-user
+     </Directory>
+ </VirtualHost>
+```
+
+### Create opendcim directories and get application from github
+```
+sudo mkdir -p /opt/openDCIM/
+cd /opt/openDCIM/
+sudo wget https://github.com/opendcim/openDCIM/archive/refs/tags/23.04.tar.gz
+sudo tar -zxpf 23.04.tar.gz
+sudo ln -s openDCIM-23.04 opendcim
+sudo mkdir -p assets/{pictures,drawings}
+sudo chown www-data:www-data assets/*
+sudo ln -s /opt/openDCIM/assets/ /opt/openDCIM/opendcim/
+sudo cp opendcim/db.inc.php-dist opendcim/db.inc.php
+```
+
+### Add user to htpasswd for apache authentication
+```
+sudo htpasswd -c /opt/openDCIM/.htpasswd dcim
+````
+
+### Enable rewrite and ssl modules as well as new opendcim site then restart apache2
+```
+sudo a2enmod rewrite
+sudo a2enmod ssl
+sudo a2ensite opendcim.conf
+sudo systemctl restart apache2
+```
+
+### Log in as user dcim and whatever password you set and finish the install
+```
+https://<server ip goes here>
+```
+
+
 
