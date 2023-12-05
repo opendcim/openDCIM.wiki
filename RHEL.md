@@ -3,7 +3,7 @@
 ### Install all the components that are necessary
 ```
 yum -y module install php:8.0/common
-yum -y install php php-gd php-intl php-ldap php-mysqlnd php-pdo php-snmp php-xml php-mbstring php-pecl-zip mod_ssl httpd mariadb-server gd graphviz wget vim
+yum -y install php php-gd php-intl php-ldap php-mysqlnd php-pdo php-snmp php-xml php-mbstring php-pecl-zip mod_ssl httpd mariadb-server gd graphviz wget vim tar
 # optional for selinux management
 yum -y install policycoreutils-python-utils
 ```
