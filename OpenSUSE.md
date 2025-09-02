@@ -60,6 +60,17 @@ openssl req -x509 -newkey rsa:4096 -keyout /etc/apache2/ssl.key/localhost.key -o
      SSLCertificateKeyFile "/etc/apache2/ssl.key/localhost.key"
      SSLCertificateFile "/etc/apache2/ssl.crt/localhost.crt"
      AllowEncodedSlashes On
+
+     AddType image/svg+xml .svg .svgz
+     <FilesMatch "\.svg$">
+          Header set Content-Type "image/svg+xml"
+          Header always set X-Content-Type-Options "nosniff"
+     </FilesMatch>
+
+     <LocationMatch "^/assets/">
+          Header always set Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none';"
+     </LocationMatch>
+
      <Directory "/opt/openDCIM">
          AllowOverride None
          Options FollowSymLinks
