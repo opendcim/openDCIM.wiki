@@ -58,6 +58,17 @@ MariaDB [(none)]> exit
      SSLCertificateFile "/etc/pki/tls/certs/localhost.crt"
      SSLCACertificateFile "/etc/pki/tls/certs/ca-bundle.crt"
      AllowEncodedSlashes On
+
+     AddType image/svg+xml .svg .svgz
+     <FilesMatch "\.svg$">
+          Header set Content-Type "image/svg+xml"
+          Header always set X-Content-Type-Options "nosniff"
+     </FilesMatch>
+
+     <LocationMatch "^/assets/">
+          Header always set Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none';"
+     </LocationMatch>
+
      <Directory /opt/openDCIM/opendcim>
          AllowOverride All
          AuthType Basic
@@ -175,6 +186,17 @@ MariaDB [(none)]> exit
      SSLCertificateFile "/etc/pki/tls/certs/localhost.crt"
      SSLCACertificateFile "/etc/pki/tls/certs/ca-bundle.crt"
      AllowEncodedSlashes On
+
+     AddType image/svg+xml .svg .svgz
+     <FilesMatch "\.svg$">
+          Header set Content-Type "image/svg+xml"
+          Header always set X-Content-Type-Options "nosniff"
+     </FilesMatch>
+
+     <LocationMatch "^/assets/">
+          Header always set Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none';"
+     </LocationMatch>
+
      <Directory /opt/openDCIM/opendcim>
          AllowOverride All
          AuthType Basic
